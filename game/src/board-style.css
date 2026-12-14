@@ -1,0 +1,22 @@
+*{box-sizing:border-box}body{margin:0;background:#101722;color:#eef3ff;font-family:Arial,Helvetica,sans-serif}
+#app{width:1280px;margin:0 auto;padding:10px 14px}
+#hud{display:flex;align-items:center;gap:18px}
+#title{font-size:30px;font-weight:900;letter-spacing:1px;color:#ffd76a}
+#objective{font-size:16px;color:#bcd2ff;flex:1}
+#turn-banner{background:#1d4ed8;padding:8px 14px;border-radius:8px;font-weight:800;font-size:17px}
+#turn-order{display:flex;gap:6px;margin:8px 0}
+.chip{padding:5px 9px;border-radius:14px;font-size:13px;font-weight:700;background:#24314a;border:2px solid transparent}
+.chip.blue{background:#1e3a8a}.chip.red{background:#7f1d1d}.chip.active{border-color:#ffd76a}.chip.done{opacity:.45}
+main{display:flex;gap:14px}
+#board{background:#223;border:3px solid #3b4a67;border-radius:8px;cursor:pointer}
+#panel{width:430px;display:flex;flex-direction:column;gap:9px}
+#unit-card,#preview,#howto,#battle-log{background:#182236;border:1px solid #33415e;border-radius:9px;padding:10px 12px}
+#unit-card{font-size:17px;line-height:1.45;min-height:104px}
+#preview{font-size:16px;color:#ffd76a;min-height:52px;font-weight:700}
+#howto{font-size:14px;line-height:1.4;color:#c7d5f5}
+#battle-log{font-size:14px;line-height:1.5;height:190px;overflow:hidden}
+#battle-log b{color:#ffd76a}
+#actions{display:flex;gap:8px}
+button{flex:1;padding:11px 4px;font-size:15px;font-weight:800;border:0;border-radius:8px;background:#2b3d5f;color:#fff;cursor:pointer}
+button:hover{background:#3b5482}#btn-end{background:#b45309}
+#result{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(5,8,15,.55);font-size:54px;font-weight:900;color:#ffd76a;text-shadow:0 3px 12px #000}
